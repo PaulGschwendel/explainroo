@@ -420,3 +420,12 @@ and Chinese. [OpenCC](https://github.com/nk2028/opencc-js) and
 compare Chinese, and [HarfBuzz](https://github.com/harfbuzz/harfbuzzjs) keeps
 web player fonts small. The fonts, including Noto Sans CJK for Japanese and
 Chinese, are under the SIL Open Font License.
+
+
+## Acknowledgements
+This work builds on many great open-source projects:
+- https://github.com/example/example
+- https://github.com/another/dep
+Special thanks to all researchers and developers.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
